@@ -1,0 +1,9 @@
+[submodule "picar_vision"]
+	path = picar_vision
+	url = git@github.com:RaymondYG/picar_vision.git
+[submodule "picar-x"]
+	path = picar-x
+	url = git@github.com:RaymondYG/picar-x.git
+[submodule "robot-hat"]
+	path = robot-hat
+	url = git@github.com:RaymondYG/robot-hat.git
